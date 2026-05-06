@@ -1,0 +1,1 @@
+package com.kunal.pulse.model; import jakarta.persistence.*; import java.time.Instant; @Entity public class IncidentInsight{ @Id @GeneratedValue(strategy=GenerationType.IDENTITY) public Long id; public String traceId; public String serviceName; public String severity; public double burnRate; @Column(length=1000) public String rca; public Instant createdAt=Instant.now(); }

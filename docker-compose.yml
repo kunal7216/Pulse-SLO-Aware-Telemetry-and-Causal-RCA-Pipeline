@@ -1,0 +1,6 @@
+services:
+  app:
+    build: .
+    container_name: pulse-slo-telemetry-rca-pipeline
+    ports:
+      - "8080:8080"

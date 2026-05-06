@@ -1,0 +1,1 @@
+package com.kunal.pulse.repo; import com.kunal.pulse.model.IncidentInsight; import org.springframework.data.jpa.repository.JpaRepository; public interface IncidentInsightRepository extends JpaRepository<IncidentInsight,Long>{ long countBySeverity(String severity); }
